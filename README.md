@@ -46,6 +46,9 @@ Based on the analysis, the following detection and mitigation controls are recom
 1.  Application Control: Implement AppLocker or Windows Defender Application Control (WDAC) to prevent the execution of untrusted binaries (like shell.exe).
 2.  Process Monitoring: Enable Windows Event ID 4688 (Process Creation) and monitor for suspicious parent-child relationships (e.g., a web browser or Office document spawning cmd.exe or powershell.exe).
 3.  Network Detection: Configure EDR/Firewall rules to alert on sustained outbound connections to non-standard ports (e.g., port 4444) with regular beaconing intervals.
-4.  PowerShell Logging: Enable Script Block Logging (Event ID 4104) to capture malicious or obfuscated PowerShell commands.
+5.  PowerShell Logging: Enable Script Block Logging (Event ID 4104) to capture malicious or obfuscated PowerShell commands.
+
+---
+*Disclaimer: All activities were performed in an isolated, controlled lab environment for educational and defensive research purposes. Never execute payloads on production systems.*
 4.  Network Detection: Configure EDR/Firewall rules to alert on sustained outbound connections to non-standard ports (e.g., port 4444) with regular beaconing intervals.
 5.  PowerShell Logging: Enable Script Block Logging (Event ID 4104) to capture malicious or obfuscated PowerShell commands.
